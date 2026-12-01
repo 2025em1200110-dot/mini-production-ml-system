@@ -7,8 +7,8 @@ import argparse
 logging.basicConfig(level=logging.INFO)
 
 # Load saved model and preprocessing
-model = joblib.load("churn_model.joblib")
-preprocessor = joblib.load("preprocessor.joblib")
+model = joblib.load("artifacts/churn_model.joblib")
+preprocessor = joblib.load("artifacts/preprocessor.joblib")
 
 def predict_batch(input_file, output_file):
     try:
