@@ -40,7 +40,7 @@ pip install -r requirements.txt
 Run batch prediction:
 
 ```bash
-python predict_batch.py sample_customers.csv churn_predictions.csv
+python serving/predict_batch.py sample_customers.csv churn_predictions.csv
 ```
 
 The output contains customer IDs, churn predictions, and churn probabilities.
