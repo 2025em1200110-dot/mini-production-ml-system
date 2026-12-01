@@ -22,8 +22,8 @@ It was selected based on its recall and PR-AUC performance.
 ## 4. Project Files
 - `MLE_Final.ipynb` – Complete project implementation
 - `predict_batch.py` – Batch prediction script
-- `churn_model.joblib` – Saved trained model
-- `preprocessor.joblib` – Saved preprocessing object
+- `artifacts/churn_model.joblib` – Saved trained model
+- `artifacts/preprocessor.joblib` – Saved preprocessing object
 - `sample_customers.csv` – Sample input data
 - `churn_predictions.csv` – Prediction results
 - `requirements.txt` – Required Python libraries
